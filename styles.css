@@ -16,7 +16,7 @@ a:focus-visible { outline: 3px solid #388bd6; outline-offset: 4px; }
 img { display: block; max-width: 100%; }
 p { margin: .5rem 0 1rem; }
 h1, h2, h3 { line-height: 1.12; letter-spacing: -.022em; margin: 0; }
-h1 { font-size: clamp(2.55rem, 5.8vw, 4.65rem); }
+h1 { font-size: clamp(2.2rem, 5.8vw, 4.15rem); text-wrap: balance; }
 h2 { font-size: clamp(1.45rem, 3vw, 2rem); }
 h3 { font-size: 1.25rem; }
 .wrap { width: min(1190px, calc(100% - 2 * clamp(1rem, 5vw, 4rem))); margin-inline: auto; }
