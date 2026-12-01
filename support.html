@@ -3,46 +3,127 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Hilfe zu GoDo! für Mac, zu iCloud-Freigaben, Zeitbuchungen und dem Excel-Export.">
+  <meta name="description" content="Hilfe für GoDo! auf dem Mac: Einstieg, iCloud, Projektfreigaben, Zeiterinnerungen, Excel und Datensicherung.">
   <title>Support – GoDo!</title>
   <link rel="icon" href="assets/zeitspur.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261202">
 </head>
 <body>
   <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-  <header class="site-header wrap">
-    <a class="brand" href="./"><img src="assets/zeitspur.png" width="38" height="38" alt="">GoDo!</a>
-    <nav aria-label="Hauptnavigation">
-      <a href="support.html" aria-current="page">Support</a>
-      <a href="datenschutz.html">Datenschutz</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img src="assets/zeitspur.png" width="40" height="40" alt="">GoDo!</a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="./">Die App</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
   </header>
-  <main id="inhalt" class="wrap reading">
-    <h1>Support für GoDo!</h1>
-    <p class="lead">Hilfe beim Einrichten, Teilen und Auswerten deiner Projekte.</p>
-    <section class="contact" aria-labelledby="kontakt">
-      <h2 id="kontakt">Kontakt</h2>
-      <p><a class="primary-link" href="mailto:marc-hager@outlook.com?subject=GoDo%21%20Support">Support per E-Mail</a></p>
-      <p>Schreib an <a href="mailto:marc-hager@outlook.com">marc-hager@outlook.com</a>. Nenne deine GoDo!- und macOS-Version sowie die Schritte, bei denen das Problem auftritt. Verwende für Anhänge nach Möglichkeit Beispieldaten.</p>
-      <address>Marc Hager<br>Eichenstraße 1<br>83626 Valley<br>Deutschland</address>
+
+  <main id="inhalt" tabindex="-1">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="wrap">
+        <h1 id="page-title">Support für GoDo!</h1>
+        <p class="lead">Hilfe beim Einstieg, bei iCloud-Freigaben und beim Erfassen deiner Arbeitszeit.</p>
+        <div class="actions">
+          <a class="button" href="mailto:marc-hager@outlook.com?subject=GoDo%21%20Support">Support per E-Mail</a>
+        </div>
+      </div>
     </section>
-    <section id="icloud">
-      <h2>iCloud verbinden</h2>
-      <p>GoDo! benötigt macOS 15 oder neuer. Melde dich unter <strong>Systemeinstellungen → Apple Account → iCloud</strong> an und prüfe die Internetverbindung. Der Status unten im GoDo!-Fenster zeigt an, ob der iCloud-Abgleich bereit ist oder noch Änderungen ausstehen.</p>
-      <p>Bei vollem iCloud-Speicher bleiben bereits gespeicherte Änderungen auf dem Mac. Sobald wieder Platz verfügbar ist, kann macOS den Upload erneut einplanen.</p>
-    </section>
-    <section id="freigaben">
-      <h2>Projekt mit dem Team teilen</h2>
-      <p>Öffne ein Projekt und wähle im Menü <strong>Projektaktionen → Freigabe verwalten</strong>. Lade die gewünschten Personen ein und lege ihre Bearbeitungsrechte fest. Die Eingeladenen öffnen den Link auf dem Mac, auf dem sie mit ihrem Apple Account bei iCloud angemeldet sind.</p>
-    </section>
-    <section id="stunden">
-      <h2>Stunden nachtragen und exportieren</h2>
-      <p>Klicke auf die Uhr am ToDo, gib die Stunden ein und bestätige mit Enter. Über <strong>Mehr …</strong> kannst du unter anderem das Buchungsdatum und eine Notiz ergänzen.</p>
-      <p>Wähle im Tab <strong>Projekt</strong> bei Bedarf Zeitraum, Person oder Kategorie und klicke auf <strong>Excel exportieren …</strong>. Die Arbeitsmappe enthält die gefilterten Buchungen.</p>
-    </section>
+
+    <div class="wrap document-layout">
+      <aside class="document-rail">
+        <nav class="contents" aria-label="Hilfethemen">
+          <h2>Hilfethemen</h2>
+          <a href="#start">Erste Schritte</a>
+          <a href="#icloud">iCloud verbinden</a>
+          <a href="#freigaben">Projekte teilen</a>
+          <a href="#stunden">Zeit buchen und Excel</a>
+          <a href="#zeiterinnerung">Zeiterinnerung</a>
+          <a href="#sicherung">Datensicherung</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+      </aside>
+
+      <div class="document-content">
+        <section class="content-card" id="start">
+          <h2>Erste Schritte</h2>
+          <p>GoDo! benötigt macOS 15 oder neuer. Über das Fragezeichen in der Symbolleiste öffnest du die GoDo-Hilfe. Der erste Rundgang führt dich durch ein lokales Beispielprojekt. Weitere Rundgänge zeigen dir die Wochenplanung, Budgets und den Excel-Import.</p>
+          <a class="text-link" href="./#demo">Kurzdemo ansehen</a>
+        </section>
+
+        <section class="content-card" id="icloud">
+          <h2>iCloud verbinden</h2>
+          <p>Melde dich unter <strong>Systemeinstellungen → Apple Account → iCloud</strong> an und prüfe die Internetverbindung. Der Status unten im GoDo-Fenster zeigt, ob der iCloud-Abgleich bereit ist oder Änderungen ausstehen.</p>
+          <details>
+            <summary>Was passiert, wenn der iCloud-Speicher voll ist?</summary>
+            <p>Bereits gespeicherte Änderungen bleiben auf dem Mac. Sobald wieder Platz verfügbar ist, kann macOS den Upload erneut einplanen.</p>
+          </details>
+        </section>
+
+        <section class="content-card" id="freigaben">
+          <h2>Projekte mit dem Team teilen</h2>
+          <ol>
+            <li>Öffne das Projekt und wähle <strong>Projektaktionen → Freigabe verwalten …</strong>.</li>
+            <li>Lade die gewünschten Personen ein und wähle, wer lesen oder bearbeiten darf.</li>
+            <li>Die eingeladenen Personen öffnen den Einladungslink auf einem Mac, auf dem sie mit ihrem Apple Account bei iCloud angemeldet sind.</li>
+          </ol>
+        </section>
+
+        <section class="content-card" id="stunden">
+          <h2>Zeit buchen und Excel verwenden</h2>
+          <p>Klicke auf die Uhr am ToDo und gib Stunden und bei Bedarf eine Notiz ein. Unter <strong>Mehr …</strong> kannst du das Buchungsdatum ändern. Mit <strong>Buchen</strong> speicherst du den Eintrag.</p>
+          <details>
+            <summary>Wie importiere ich mehrere Projekte aus Excel?</summary>
+            <p>Wähle <strong>Ablage → ToDos und Stunden aus Excel importieren …</strong>. Ordne Tabellenspalten und Projekte zu. In der Vorschau siehst du die Zeilen, die übernommen oder mit Begründung übersprungen werden. Zeilen ohne Datum kannst du als offene ToDos mit Planzeit übernehmen.</p>
+          </details>
+          <details>
+            <summary>Wie exportiere ich ToDos oder Stunden?</summary>
+            <p>Unter <strong>Ablage</strong> kannst du ToDos oder Stunden als eigene Excel-Datei exportieren. Für gefilterte Buchungen eines Projekts öffnest du <strong>Projekt → Buchungen</strong>, setzt Zeitraum, Person oder Kategorie und wählst <strong>Excel exportieren …</strong>.</p>
+          </details>
+        </section>
+
+        <section class="content-card" id="zeiterinnerung">
+          <h2>Zeiterinnerung einstellen</h2>
+          <p>Öffne die Glocke in <strong>Meine Woche</strong> oder <strong>GoDo → Einstellungen</strong>. Aktiviere <strong>Ans Zeitbuchen erinnern</strong> und wähle Uhrzeit und Wochentage.</p>
+          <details>
+            <summary>Warum erscheint keine Mitteilung?</summary>
+            <p>Prüfe unter <strong>Systemeinstellungen → Mitteilungen</strong>, ob GoDo Mitteilungen und Banner anzeigen darf. Der aktive Fokus kann die Anzeige beeinflussen. Über <strong>Testmeldung senden</strong> prüfst du sie direkt in GoDo.</p>
+          </details>
+          <details>
+            <summary>Was passiert bei einer verpassten Erinnerung?</summary>
+            <p>Kann GoDo beim nächsten Öffnen die Zustellung der Erinnerung vom Vortag nicht bestätigen, siehst du deinen letzten Zeiteintrag. Bei älteren Einträgen erscheint der Buchungstag.</p>
+          </details>
+        </section>
+
+        <section class="content-card" id="sicherung">
+          <h2>Datensicherung und Wiederherstellung</h2>
+          <p>Unter <strong>Ablage → Datensicherung …</strong> wählst du den Speicherort und siehst den Stand deiner Sicherungen. Wiederhergestellte Projekte findest du im lokalen Arbeitsbereich. Wenn du ihn später öffnen willst, wähle <strong>Ablage → Lokale Projekte öffnen</strong>.</p>
+        </section>
+
+        <section class="contact-card" id="kontakt">
+          <div>
+            <h2>Kontakt zum Support</h2>
+            <p>Nenne deine GoDo- und macOS-Version und beschreibe kurz, wie sich das Problem auslösen lässt. Verwende für Anhänge nach Möglichkeit Beispieldaten.</p>
+          </div>
+          <address>
+            Marc Hager<br>
+            Eichenstraße 1<br>
+            83626 Valley<br>
+            Deutschland<br>
+            <a href="mailto:marc-hager@outlook.com">marc-hager@outlook.com</a>
+          </address>
+        </section>
+      </div>
+    </div>
   </main>
-  <footer class="site-footer wrap">
-    <a href="./">GoDo!</a><a href="support.html">Support</a><a href="datenschutz.html">Datenschutz</a>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./"><img src="assets/zeitspur.png" width="34" height="34" alt="">GoDo! für Mac</a>
+      <nav aria-label="Fußnavigation"><a href="support.html" aria-current="page">Support</a><a href="datenschutz.html">Datenschutz</a></nav>
+    </div>
   </footer>
 </body>
 </html>
