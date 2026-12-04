@@ -3,110 +3,269 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="GoDo! für Mac verbindet Projektplanung, Wochenübersicht und Zeiterfassung. Sieh, wie gebuchte Stunden dein Projektbudget verändern.">
-  <meta property="og:title" content="GoDo! – Projektplanung und Zeiterfassung für Mac">
-  <meta property="og:description" content="Plane Ziele und ToDos, organisiere deine Woche und vergleiche gebuchte Stunden mit deinem Budget.">
-  <meta property="og:image" content="https://kazomotos.github.io/godo-support/assets/01-Mindmap.png">
-  <title>GoDo! – Projektplanung und Zeiterfassung für Mac</title>
+  <meta name="description" content="GoDo! für Mac verbindet Projektplanung, Zeiterfassung und Stundenbudgets. Mit Textkorrektur, Excel-Import und PDF-Kundenberichten.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GoDo! für Mac – Deine Woche im Plan. Dein Budget im Blick.">
+  <meta property="og:description" content="Plane Kundenprojekte, buche Zeit direkt am ToDo und behalte das verbleibende Stundenbudget im Blick.">
+  <meta property="og:image" content="https://kazomotos.github.io/godo-support/assets/02-Wochenplanung.png">
+  <meta property="og:image:alt" content="Wochenplan in GoDo! mit Aufgaben und Stunden aus mehreren Projekten">
+  <title>GoDo! für Mac – Projektplanung und Zeiterfassung</title>
   <link rel="icon" href="assets/zeitspur.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=20261202">
+  <link rel="stylesheet" href="styles.css?v=20261204">
+  <link rel="stylesheet" href="product.css?v=20261204-4">
+  <script defer src="product.js?v=20261204-2"></script>
 </head>
-<body>
+<body class="product-page">
   <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-  <header class="site-header">
+  <header class="site-header product-header">
     <div class="wrap header-inner">
-      <a class="brand" href="./"><img src="assets/zeitspur.png" width="40" height="40" alt="">GoDo!</a>
+      <a class="brand" href="./" aria-current="page"><img src="assets/zeitspur.png" width="38" height="38" alt="">GoDo!</a>
       <nav class="site-nav" aria-label="Hauptnavigation">
-        <a href="./" aria-current="page">Die App</a>
-        <a href="support.html">Support</a>
-        <a href="datenschutz.html">Datenschutz</a>
+        <a href="#ablauf">App-Tour</a>
+        <a href="#funktionen">Funktionen</a>
+        <a href="#kundenbericht">Kundenberichte</a>
+        <a class="nav-demo" href="#demo">Video ansehen</a>
       </nav>
     </div>
   </header>
 
   <main id="inhalt" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="platform">Für macOS 15 oder neuer</p>
-        <h1 id="hero-title"><span>Projekte planen.</span> <span>Zeit erfassen.</span></h1>
-        <p class="lead">Ordne Ziele und ToDos, plane deine Woche und buche Stunden direkt an der Aufgabe. GoDo zeigt dir dabei, wie viel Projektbudget noch übrig ist.</p>
-        <div class="actions">
-          <a class="button" href="#demo">Demo ansehen</a>
-          <a class="button button-secondary" href="#funktionen">Funktionen entdecken</a>
+    <section class="product-hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-intro">
+          <div>
+            <div class="hero-brand">
+              <img src="assets/zeitspur.png" width="72" height="72" alt="">
+              <div>
+                <strong>GoDo!</strong>
+                <p class="product-label">Projektplanung und Zeiterfassung für Mac</p>
+              </div>
+            </div>
+            <h1 id="hero-title">Deine Woche im Plan.<br><span>Dein Budget im Blick.</span></h1>
+          </div>
+          <div class="hero-aside">
+            <p class="lead">Plane Aufgaben aus mehreren Kundenprojekten, buche Zeit direkt am ToDo und sieh, wie viele Stunden noch übrig sind.</p>
+            <div class="actions">
+              <a class="button" href="#ablauf">App erkunden</a>
+              <a class="button button-secondary" href="#demo">Kurzdemo ansehen</a>
+            </div>
+            <p class="product-platform">Für Freelancer und kleine Agenturen · ab macOS 15</p>
+          </div>
         </div>
+
+        <!-- Without JavaScript, the links jump to the corresponding screenshots below. -->
+        <section class="app-gallery" id="ablauf" aria-label="App-Tour mit Beispielprojekten" data-gallery>
+          <nav class="gallery-tabs" aria-label="GoDo-Ansichten" data-gallery-tabs>
+            <a id="tab-wochenplanung" href="#wochenplanung">Wochenplan</a>
+            <a id="tab-zeiterfassung" href="#zeiterfassung">Zeitbuchung</a>
+            <a id="tab-budgets" href="#budgets">Stundenbudgets</a>
+            <a id="tab-projektbericht" href="#projektbericht">Projektbericht</a>
+            <a id="tab-verteilung" href="#verteilung">Ist-Verteilung</a>
+          </nav>
+
+          <article class="gallery-panel" id="wochenplanung" data-gallery-panel>
+            <a class="gallery-shot" href="assets/02-Wochenplanung.png" aria-label="Wochenplan in voller Größe öffnen">
+              <img src="assets/02-Wochenplanung.png" width="1440" height="900" fetchpriority="high" alt="Ansicht Meine Woche mit farbigen Projektbalken, Aufgaben und täglichen Plan- und Ist-Stunden">
+            </a>
+            <div class="gallery-caption">
+              <h2>Alle Projekte in einer Woche</h2>
+              <p>Ordne Aufgaben aus mehreren Kundenprojekten deinen Arbeitstagen zu. Sieh pro Tag, was geplant und schon gebucht ist. Hinterlege deine Regelwoche und Abwesenheiten. Aufgaben, die Ruhe brauchen, kannst du im Plan hervorheben.</p>
+            </div>
+          </article>
+          <article class="gallery-panel" id="zeiterfassung" data-gallery-panel>
+            <a class="gallery-shot" href="assets/zeit-buchen.png" aria-label="Zeitbuchung in voller Größe öffnen">
+              <img src="assets/zeit-buchen.png" width="1440" height="900" loading="lazy" decoding="async" alt="Dialog Zeit erfassen am ToDo Navigation testen mit 1,5 Stunden und einer Notiz">
+            </a>
+            <div class="gallery-caption">
+              <h2>Stunden direkt am ToDo</h2>
+              <p>Buche nach getaner Arbeit, auch für ein anderes Datum. Über die macOS-Menüleiste kannst du aus jeder App Aufgaben anlegen und Stunden erfassen.</p>
+            </div>
+          </article>
+          <article class="gallery-panel" id="budgets" data-gallery-panel>
+            <a class="gallery-shot" href="assets/05-Quartalsbudgets.png" aria-label="Quartalsbudgets in voller Größe öffnen">
+              <img src="assets/05-Quartalsbudgets.png" width="1440" height="900" loading="lazy" decoding="async" alt="Quartalsübersicht mit Budget, gebuchten Stunden und Warnung bei Überschreitung">
+            </a>
+            <div class="gallery-caption">
+              <h2>Stundenbudgets pro Auftrag</h2>
+              <p>Sieh gebuchte Stunden und verbleibendes Budget nach Projekt und Kategorie. Pflege wiederkehrende Budgets für laufende Aufträge und prüfe in der Quartalsübersicht den Übertrag.</p>
+            </div>
+          </article>
+          <article class="gallery-panel" id="projektbericht" data-gallery-panel>
+            <a class="gallery-shot" href="assets/projektbericht.png" aria-label="Projektbericht in voller Größe öffnen">
+              <img src="assets/projektbericht.png" width="1440" height="900" loading="lazy" decoding="async" alt="Projektbericht für den Website-Relaunch mit Planzeit, gebuchten Stunden und Restbudget nach Kategorie">
+            </a>
+            <div class="gallery-caption">
+              <h2>Plan, Ist und Rest vergleichen</h2>
+              <p>Im Beispiel „Website-Relaunch“ sind 162,5 von 240 Stunden gebucht. Der Bericht zeigt die verbleibenden 77,5 Stunden und schlüsselt sie nach Kategorien auf.</p>
+            </div>
+          </article>
+          <article class="gallery-panel" id="verteilung" data-gallery-panel>
+            <a class="gallery-shot" href="assets/personenvergleich.png" aria-label="Ist-Verteilung in voller Größe öffnen">
+              <img src="assets/personenvergleich.png" width="1440" height="900" loading="lazy" decoding="async" alt="Zwei Ringdiagramme in GoDo mit gebuchten Stunden pro Projekt für zwei Personen">
+            </a>
+            <div class="gallery-caption">
+              <h2>Wohin die Zeit fließt</h2>
+              <p>Vergleiche gebuchte Stunden nach Projekt oder Person. Ein Klick auf ein Projekt zeigt dir, wie sich die Zeit auf seine Kategorien verteilt.</p>
+            </div>
+          </article>
+        </section>
       </div>
-      <figure class="hero-media">
-        <a href="assets/01-Mindmap.png" aria-label="Mindmap in voller Größe öffnen">
-          <img src="assets/01-Mindmap.png" width="1440" height="900" fetchpriority="high" alt="Mindmap in GoDo mit drei Zielzweigen und ihren Aufgaben">
-        </a>
-        <figcaption>Mindmap im Beispielprojekt „Website-Relaunch“</figcaption>
-      </figure>
     </section>
 
-    <section class="demo-section wrap" id="demo" aria-labelledby="demo-title">
-      <div class="demo-panel">
-        <div class="demo-copy">
-          <h2 id="demo-title">GoDo in Aktion</h2>
-          <p>Der Rundgang zeigt Wochenplan, Mindmap und Gantt sowie eine Zeitbuchung und die Auswertung im Quartalsbudget.</p>
-          <p class="meta">28 Sekunden · mit Texteinblendungen</p>
+    <section class="product-section planning-section" id="funktionen" aria-labelledby="funktionen-titel">
+      <div class="wrap">
+        <header class="section-heading" id="projektplanung">
+          <h2 id="funktionen-titel">Ein Projekt. Drei Ansichten.</h2>
+          <p>Sortiere Ideen in der Mindmap, prüfe Termine im Gantt und arbeite die Aufgaben in der Liste ab. Jede Ansicht nutzt dieselben Ziele, ToDos und Buchungen.</p>
+        </header>
+        <div class="planning-views">
+          <article class="feature-preview feature-mindmap">
+            <h3>Mindmap</h3>
+            <p>Bring Ziele, Unterziele und Aufgaben in eine visuelle Ordnung und verschiebe ganze Zweige per Drag and Drop.</p>
+            <a class="app-shot" href="assets/01-Mindmap.png" aria-label="Mindmap in voller Größe öffnen">
+              <img src="assets/01-Mindmap.png" width="1440" height="900" loading="lazy" decoding="async" alt="Mindmap des Website-Relaunchs mit drei Zielzweigen und ihren Aufgaben">
+            </a>
+          </article>
+          <article class="feature-preview feature-gantt">
+            <h3>Gantt</h3>
+            <p>Sieh, wann Aufgaben anstehen, Ziele fällig werden und an welchen Tagen Zeit gebucht wurde.</p>
+            <a class="app-shot" href="assets/03-Gantt.png" aria-label="Gantt in voller Größe öffnen">
+              <img src="assets/03-Gantt.png" width="1440" height="900" loading="lazy" decoding="async" alt="Gantt-Zeitleiste für den Website-Relaunch mit Zielbalken und Aufgaben">
+            </a>
+          </article>
+          <article class="feature-preview feature-list">
+            <h3>ToDo-Liste</h3>
+            <p>Filtere Aufgaben über Projekte hinweg. Ergänze Checklisten und Anhänge oder lege Aufgaben als Serie an.</p>
+            <a class="app-shot" href="assets/alle-todos.png" aria-label="ToDo-Liste in voller Größe öffnen">
+              <img src="assets/alle-todos.png" width="1440" height="900" loading="lazy" decoding="async" alt="Projektübergreifende ToDo-Liste mit Filtern, Planstunden und gebuchten Stunden">
+            </a>
+          </article>
         </div>
-        <video controls playsinline preload="metadata" poster="assets/GoDo-Vorschau.jpg" width="1920" height="1080"
-               aria-label="GoDo-Demo mit Wochenplanung, Mindmap, Gantt, Zeitbuchung und Kategoriebudgets">
-          <source src="assets/GoDo-Vorschau.mp4" type="video/mp4">
-          <a href="assets/GoDo-Vorschau.mp4">GoDo-Demo als MP4 öffnen</a>
+      </div>
+    </section>
+
+    <section class="product-section correction-section" id="textverbesserung" aria-labelledby="textverbesserung-titel">
+      <div class="wrap correction-layout">
+        <div>
+          <p class="product-label">Text verbessern</p>
+          <h2 id="textverbesserung-titel">Ein Klick für saubere Texte.</h2>
+          <p>Der Zauberstab korrigiert Rechtschreibung und Großschreibung direkt im Entwurf. GoDo erkennt die Sprache automatisch. Du kannst die Korrektur mit <kbd>⌘ + Return</kbd> auslösen und im Feld rückgängig machen.</p>
+          <p>Das funktioniert in der Menüleiste, bei ToDos, Zielen, Entscheidungen, Checklisten und Buchungsnotizen.</p>
+          <dl class="correction-example" aria-label="Beispiel für die Textkorrektur">
+            <div><dt>Eingabe</dt><dd>etiketten drucken</dd></div>
+            <div><dt>Korrigiert</dt><dd>Etiketten drucken</dd></div>
+          </dl>
+        </div>
+        <a class="app-shot correction-shot" href="assets/text-optimieren.png" aria-label="Menüleistenformular in voller Größe öffnen">
+          <img src="assets/text-optimieren.png" width="420" height="428" loading="lazy" decoding="async" alt="GoDo!-Menüleistenformular mit korrigiertem ToDo-Titel und Zauberstab am Textfeld">
+        </a>
+      </div>
+    </section>
+
+    <section class="product-section report-section" id="kundenbericht" aria-labelledby="bericht-titel">
+      <div class="wrap report-layout">
+        <div class="report-copy">
+          <p class="product-label">PDF-Kundenberichte</p>
+          <h2 id="bericht-titel">Zeig, was du geleistet hast.</h2>
+          <p>Wähle Zeitraum und Kategorien. GoDo übernimmt die gebuchten Stunden und berechnet die anteiligen Budgets. Du entscheidest, welche Budgetangaben im Bericht erscheinen.</p>
+          <ul class="report-points">
+            <li>Gestalte den Bericht mit eigenem Logo, Farbakzent und Text.</li>
+            <li>Füge die relevanten ToDos als Anhang hinzu.</li>
+            <li>Speichere die Einstellungen als Projektvorlage für den nächsten Bericht.</li>
+          </ul>
+          <a class="button" href="assets/kundenbericht-beispiel.pdf">Beispielbericht öffnen (PDF)</a>
+          <a class="app-shot report-entry" href="assets/kundenbericht-in-godo.png" aria-label="Einstieg zum Kundenbericht in voller Größe öffnen">
+            <img src="assets/kundenbericht-in-godo.png" width="1200" height="305" loading="lazy" decoding="async" alt="Aktuelle Projektansicht mit dem Zeitvergleich und der Schaltfläche Kundenbericht oben rechts">
+          </a>
+        </div>
+        <figure class="report-preview">
+          <a href="assets/kundenbericht-beispiel.pdf" aria-label="Vollständigen Beispielbericht als PDF öffnen">
+            <img src="assets/kundenbericht-vorschau.png" width="714" height="629" loading="lazy" decoding="async" alt="Leistungsbericht für Kundenportal Nord mit 22,6 gebuchten Stunden, 40 Stunden Budget und Kategorien Beratung und Support">
+          </a>
+          <figcaption>Leistungsbericht mit Beispieldaten</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="product-section wrap" id="zusammenarbeit" aria-labelledby="weiterarbeiten-titel">
+      <header class="section-heading">
+        <h2 id="weiterarbeiten-titel">Nimm mit, was schon da ist.</h2>
+        <p>Übernimm deine Excel-Daten. Arbeite allein weiter oder teile ausgewählte Projekte mit deinem Team.</p>
+      </header>
+      <div class="extras-layout">
+        <article class="excel-feature">
+          <div>
+            <h3>Excel-Import für mehrere Projekte</h3>
+            <p>Ordne Spalten und Projekte zu. In der Vorschau siehst du, was GoDo übernimmt und welche Zeilen als Duplikate erkannt wurden. ToDos und Zeitbuchungen kannst du getrennt als XLSX exportieren.</p>
+          </div>
+          <a class="app-shot" href="assets/excel-import.png" aria-label="Excel-Importvorschau in voller Größe öffnen">
+            <img src="assets/excel-import.png" width="1440" height="900" loading="lazy" decoding="async" alt="Excel-Importvorschau mit Projektzuordnung und Hinweisen zu Duplikaten">
+          </a>
+        </article>
+        <article class="extra-card">
+          <h3>Private iCloud-Freigaben</h3>
+          <p>Lade Projektmitglieder ein und vergib Lese- oder Bearbeitungsrechte. Im Wochenplan siehst du ihre Aufgaben und, wenn sie die Verfügbarkeit teilen, ihre Arbeitskapazität.</p>
+          <a class="text-link" href="support.html#freigaben">Projektfreigaben erklärt</a>
+          <a class="app-shot sharing-shot" href="assets/geteilte-projekte.png" aria-label="Geteilte Projekte in voller Größe öffnen">
+            <img src="assets/geteilte-projekte.png" width="1040" height="242" loading="lazy" decoding="async" alt="Geteilte Beispielprojekte mit Lese- und Bearbeitungsrechten">
+          </a>
+        </article>
+        <article class="extra-card">
+          <h3>Rundgänge in der App</h3>
+          <p>Spiel Zeitbuchungen, Wochenplanung, Budgets und Excel-Import mit Beispieldaten im eigenen Übungsbereich durch. Das Fragezeichen öffnet die Hilfe zur gerade sichtbaren Ansicht.</p>
+          <a class="text-link" href="support.html#start">Erste Schritte</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-section demo-section" id="demo" aria-labelledby="demo-titel">
+      <div class="wrap demo-layout">
+        <div>
+          <h2 id="demo-titel">GoDo! in 18 Sekunden</h2>
+          <p>Plane deine Woche, buche Stunden, korrigiere Texte und erstelle einen PDF-Kundenbericht. Die Demo zeigt den Ablauf direkt in GoDo.</p>
+          <a class="text-link" href="assets/GoDo-Vorschau.mp4?v=20261204-3">Video als MP4 öffnen</a>
+        </div>
+        <video controls playsinline preload="none" poster="assets/GoDo-Vorschau.jpg?v=20261204-3" width="1600" height="900" aria-label="Animierte GoDo-Kurzdemo mit Texteinblendungen">
+          <source src="assets/GoDo-Vorschau.mp4?v=20261204-3" type="video/mp4">
+          Dein Browser kann das Video hier nicht abspielen.
         </video>
       </div>
     </section>
 
-    <section class="features wrap" id="funktionen" aria-labelledby="features-title">
-      <h2 id="features-title">So arbeitest du mit GoDo</h2>
-      <article class="feature" id="projektplanung">
-        <div class="feature-copy">
-          <h3>Ziele, Aufgaben und Termine</h3>
-          <p>Ordne Ziele, Unterziele und ToDos in der Mindmap oder Liste. Im Gantt siehst du Laufzeiten und gebuchte Stunden auf einer Zeitleiste für Woche, Monat oder Jahr.</p>
-        </div>
-        <a class="app-shot" href="assets/03-Gantt.png" aria-label="Gantt-Zeitleiste in voller Größe öffnen">
-          <img src="assets/03-Gantt.png" width="1440" height="900" loading="lazy" alt="Gantt-Zeitleiste mit Zielbalken, ToDos und gebuchten Stunden">
-        </a>
-      </article>
-      <article class="feature" id="wochenplanung">
-        <div class="feature-copy">
-          <h3>Eine Woche für alle Projekte</h3>
-          <p>Verteile Aufgaben auf deine Arbeitstage oder plane sie für eine andere Person ein. Planstunden und gebuchte Zeit stehen direkt am jeweiligen Tag. Eine einstellbare macOS-Erinnerung hilft dir, regelmäßig Zeit zu erfassen.</p>
-        </div>
-        <a class="app-shot" href="assets/02-Wochenplanung.png" aria-label="Wochenplanung in voller Größe öffnen">
-          <img src="assets/02-Wochenplanung.png" width="1440" height="900" loading="lazy" alt="Meine Woche mit Aufgaben aus drei Projekten und farbigen Balken für die geplanten Stunden">
-        </a>
-      </article>
-      <article class="feature" id="budgets">
-        <div class="feature-copy">
-          <h3>Stunden und Budgets vergleichen</h3>
-          <p>Buche Stunden mit Datum und Notiz. Klappe in der Budgetübersicht die Kategorien auf und sieh, wie viel Zeit je Person gebucht wurde. In der Quartalsansicht kannst du den Übertrag zuschalten.</p>
-        </div>
-        <a class="app-shot" href="assets/05-Quartalsbudgets.png" aria-label="Quartalsbudgets in voller Größe öffnen">
-          <img src="assets/05-Quartalsbudgets.png" width="1440" height="900" loading="lazy" alt="Quartalsbudgets mit Kategoriezeilen, Personenanteilen und Warnungen bei Budgetüberschreitungen">
-        </a>
-      </article>
-    </section>
-
-    <section class="wrap companion-grid" aria-label="Excel und Zusammenarbeit">
-      <article class="companion">
-        <h2>Excel-Daten übernehmen</h2>
-        <p>Ordne ToDos und Zeitbuchungen aus einer Arbeitsmappe mehreren Projekten zu und prüfe das Ergebnis in der Vorschau. ToDos und Stunden kannst du getrennt exportieren.</p>
-        <a class="text-link" href="support.html#stunden">Hilfe zu Import und Export</a>
-      </article>
-      <article class="companion">
-        <h2>Projekte privat teilen</h2>
-        <p>Lade dein Team über iCloud ein. Lege für jede Person fest, ob sie das Projekt lesen oder bearbeiten darf.</p>
-        <a class="text-link" href="support.html#freigaben">Hilfe zu Projektfreigaben</a>
-      </article>
+    <section class="product-section wrap faq-section" id="fragen" aria-labelledby="fragen-titel">
+      <div>
+        <h2 id="fragen-titel">Häufige Fragen</h2>
+        <a class="text-link" href="support.html">Zur GoDo-Hilfe</a>
+      </div>
+      <div class="product-questions">
+        <details>
+          <summary>Auf welchen Macs läuft GoDo?</summary>
+          <p>GoDo! benötigt macOS 15 oder neuer und läuft auf Macs mit Apple Silicon oder Intel.</p>
+        </details>
+        <details>
+          <summary>Kann ich Stunden später eintragen?</summary>
+          <p>Ja. Im Buchungsdialog wählst du den Tag und ergänzt bei Bedarf eine Notiz. Einträge kannst du später korrigieren oder stornieren.</p>
+        </details>
+        <details>
+          <summary>Wie speichere und teile ich meine Daten?</summary>
+          <p>GoDo hält die Daten auf deinem Mac und kann sie über iCloud abgleichen. Für Projektfreigaben brauchen die eingeladenen Personen einen Mac mit eingerichtetem Apple Account für iCloud. Lokale ZIP-Sicherungen kannst du aus der App speichern.</p>
+        </details>
+        <details>
+          <summary>Wann ist GoDo erhältlich?</summary>
+          <p>GoDo! wird für die Veröffentlichung im Mac App Store vorbereitet.</p>
+        </details>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a class="brand" href="./"><img src="assets/zeitspur.png" width="34" height="34" alt="">GoDo! für Mac</a>
-      <nav aria-label="Fußnavigation"><a href="support.html">Support</a><a href="datenschutz.html">Datenschutz</a></nav>
+      <nav aria-label="Fußnavigation">
+        <a href="#fragen">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
     </div>
   </footer>
 </body>
